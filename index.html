@@ -1,1 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>U.H.S. AGARPUR</title>
 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#1565c0);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+nav{
+    background:#003366;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+.about{
+    background:#f5f5f5;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    height:300px;
+    object-fit:cover;
+}
+
+.contact{
+    background:#e8f0fe;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.highlight{
+    color:#ffeb3b;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>U.H.S. AGARPUR</h1>
+    <p>Knowledge • Discipline • Excellence</p>
+    <p>UDISE Code: 10221601910</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Our School</h2>
+    <p>
+        U.H.S. AGARPUR is a Senior Secondary School located at Agarpur,
+        Machhipur, Goradih, Bhagalpur, Bihar - 813210.
+        The school is dedicated to academic excellence, character building,
+        and holistic development of students from Classes 9 to 12.
+    </p>
+</section>
+
+<section id="academics">
+    <h2 class="section-title">Academic Programs</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Class IX</h3>
+            <p>Quality secondary education with a strong foundation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Class X</h3>
+            <p>Board examination preparation and academic excellence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Class XI</h3>
+            <p>Higher secondary education with future-focused learning.</p>
+        </div>
+
+        <div class="card">
+            <h3>Class XII</h3>
+            <p>Career readiness and preparation for higher studies.</p>
+        </div>
+    </div>
+</section>
+
+<section id="facilities" class="about">
+    <h2 class="section-title">Facilities</h2>
+
+    <div class="cards">
+        <div class="card">✅ Experienced Teachers</div>
+        <div class="card">✅ Spacious Classrooms</div>
+        <div class="card">✅ Library Facility</div>
+        <div class="card">✅ NCC Activities</div>
+        <div class="card">✅ Sports Activities</div>
+        <div class="card">✅ Safe Learning Environment</div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">School Gallery</h2>
+
+    <div class="gallery">
+
+        <div>
+            <img src="classroom.jpg" alt="Classroom Activity">
+            <p style="text-align:center;margin-top:10px;">
+                Interactive Classroom Learning
+            </p>
+        </div>
+
+        <div>
+            <img src="ncc.jpg" alt="NCC Activity">
+            <p style="text-align:center;margin-top:10px;">
+                NCC and Co-Curricular Activities
+            </p>
+        </div>
+
+    </div>
+
+    <p style="margin-top:20px;text-align:center;">
+        Replace <b>classroom.jpg</b> and <b>ncc.jpg</b> with your uploaded photographs.
+    </p>
+
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <p><strong>School:</strong> U.H.S. AGARPUR</p>
+    <p><strong>UDISE Code:</strong> 10221601910</p>
+    <p><strong>Address:</strong> Agarpur, Machhipur, Goradih, Bhagalpur - 813210, Bihar</p>
+    <p><strong>Phone:</strong> 7870753647</p>
+    <p><strong>Email:</strong> agarpur.uhs@gmail.com</p>
+</section>
+
+<footer>
+    <p>
+        © 2026 U.H.S. AGARPUR |
+        <span class="highlight">Knowledge • Discipline • Excellence</span>
+    </p>
+</footer>
+
+</body>
+</html>
